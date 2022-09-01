@@ -1,1 +1,2 @@
+* [https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud](Learn Git Tutorial)
 * [Basic Git Workflow](https://medium.com/@peterjussi/a-basic-git-workflow-for-smaller-projects-d8694d50297d#:~:text=%20A%20Basic%20Git%20Workflow%20for%20Small%20Projects,rebase%20to%20clean%20it%20up.%20While...%20More%20)
